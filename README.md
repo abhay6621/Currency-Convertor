@@ -1,7 +1,6 @@
 
 - A web app for converting currencies in real-time
 - Built with HTML, CSS, and JavaScript
-- Utilizes fawazahmed0/currency-api for accurate exchange rates
 - Features:
     - Real-time exchange rates
     - User-friendly interface
